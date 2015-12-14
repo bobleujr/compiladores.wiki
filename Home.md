@@ -16,12 +16,12 @@ C:\(project_path...)\VisuAlg\src\org\visualg\jcclexer>C:(project_path...)\VisuAl
 
 O javacc irá gerar um analisador lexico baseado nos parametros definidos no arquivo java1.5.jj.
 
-TokenMgrError.java
-ParseException.java
-Token.java
-JavaCharStream.java *(NAO deletar, esse arquivo é modificado para ser reconhecido pelo netbeans)
-JavaParserConstants.java
-JavaParserTokenManager.java
+*TokenMgrError.java
+*ParseException.java
+*Token.java
+*JavaCharStream.java *(NAO deletar, esse arquivo é modificado para ser reconhecido pelo netbeans)
+*JavaParserConstants.java
+*JavaParserTokenManager.java
 
 Ao modificar o arquivo java1.5.jj pode-se deletar os arquivos gerados pela ultima vez e compilar novamente para
 obter o novo analisador. No java1.5.jj está definido o pacote, então ele automaticamente será reconhecido pelo projeto.
