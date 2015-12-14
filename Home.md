@@ -1,8 +1,3 @@
-// ************************************************************//
-		#JavaCC Lexer integrated with NetBeans Platform
-// ************************************************************//
-
-
 ##Part 1 - Lexer (Analisador Léxico)
 https://platform.netbeans.org/tutorials/nbm-javacc-lexer.html
 
